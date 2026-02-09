@@ -1,0 +1,19 @@
+{
+  "name": "discord-x-bot",
+  "version": "1.0.0",
+  "description": "X投稿本文を自動抽出するDiscord Bot",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.3",
+    "node-fetch": "^2.7.0"
+  }
+}
